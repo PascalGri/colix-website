@@ -1,0 +1,93 @@
+:root {
+  color-scheme: dark;
+  --bg: #141818;
+  --panel: #1c2120;
+  --line: #37423f;
+  --text: #f1f4f0;
+  --subtle: #b5c1bc;
+  --accent: #b9ebd3;
+  font: 1rem/1.6 system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  scroll-padding-top: 1.5rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--accent); text-underline-offset: .25em; }
+a:hover { color: #fff; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+[hidden] { display: none !important; }
+p { color: var(--subtle); margin: 0 0 1.25rem; }
+h1, h2, h3 { margin: 0; line-height: 1.12; }
+.shell { width: min(100% - 3rem, 71rem); margin-inline: auto; }
+.skip { position: absolute; inset: .5rem auto auto .5rem; transform: translateY(-200%); background: var(--panel); padding: .5rem; z-index: 1; }
+.skip:focus { transform: none; }
+.site-header, .site-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  padding-block: 1.25rem;
+}
+.site-header { border-bottom: 1px solid var(--line); }
+.brand { display: inline-flex; align-items: center; gap: .55rem; text-decoration: none; font-weight: 680; color: var(--text); }
+nav { display: flex; flex-wrap: wrap; gap: clamp(.8rem, 2.3vw, 1.75rem); }
+nav a { font-size: .95rem; color: var(--subtle); text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.hero {
+  padding-top: clamp(3rem, 8vw, 6.4rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 2rem;
+}
+h1 { font-size: clamp(2.65rem, 7.25vw, 6rem); letter-spacing: -.065em; font-weight: 650; }
+.intro { max-width: 34rem; font-size: clamp(1.05rem, 2vw, 1.28rem); margin-top: 1.4rem; }
+.hero-icon { width: clamp(8rem, 20vw, 15rem); margin-inline: 1rem; }
+.store-row { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: 1.6rem; }
+.store-status, .store-link { border: 1px solid var(--line); border-radius: .6rem; padding: .6rem .85rem; font-size: .94rem; }
+.store-status { color: var(--accent); }
+.store-link { background: var(--accent); color: #182420; font-weight: 700; text-decoration: none; }
+.store-link:hover { background: #e2f8ed; color: #182420; }
+.requirements { font-size: .93rem; color: var(--subtle); }
+.editor-image { grid-column: 1 / -1; margin: .6rem 0 0; }
+.editor-image img, .feature img { border-radius: .8rem; border: 1px solid var(--line); width: 100%; background: var(--panel); }
+figcaption { margin-top: .55rem; color: var(--subtle); font-size: .9rem; }
+.features { margin-top: clamp(4rem, 8vw, 7.5rem); }
+h2 { font-size: clamp(1.8rem, 3.7vw, 3.1rem); letter-spacing: -.04em; }
+h3 { font-size: clamp(1.2rem, 2.5vw, 1.85rem); letter-spacing: -.025em; }
+.feature {
+  display: grid;
+  grid-template-columns: minmax(14rem, .75fr) minmax(0, 1.25fr);
+  gap: clamp(1.2rem, 4.6vw, 4.5rem);
+  align-items: center;
+  padding-block: clamp(1.8rem, 5vw, 3.5rem);
+  border-bottom: 1px solid var(--line);
+}
+.feature p, .workflow p { margin: .9rem 0 0; }
+.workflow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; padding-block: 2.5rem 3.8rem; }
+.workflow h3 { font-size: 1.25rem; }
+.privacy-strip { border-block: 1px solid var(--line); background: var(--panel); padding-block: clamp(2rem, 5vw, 4rem); }
+.privacy-strip p { margin: 1rem 0; max-width: 40rem; }
+.document { margin: clamp(2.5rem, 6vw, 5rem) auto; max-width: 47rem; }
+.document h1 { font-size: clamp(2.4rem, 6vw, 4rem); margin-bottom: 1.2rem; }
+.document h2 { font-size: 1.4rem; letter-spacing: -.02em; margin-top: 2.25rem; margin-bottom: .7rem; }
+.document address { font-style: normal; color: var(--subtle); line-height: 1.65; }
+.document dl { margin: 0; }
+.document dt { color: var(--text); font-weight: 650; margin-top: 1.1rem; }
+.document dd { margin: .3rem 0 0; color: var(--subtle); }
+.contact { display: inline-block; margin: 0 0 .25rem; font-weight: 650; }
+.site-footer { border-top: 1px solid var(--line); }
+
+@media (max-width: 44rem) {
+  .shell { width: calc(100% - 2rem); }
+  .hero { grid-template-columns: 1fr; gap: 1.25rem; }
+  .hero-icon { display: none; }
+  .feature, .workflow { grid-template-columns: 1fr; }
+  .workflow { gap: 1.4rem; }
+}
+@media (max-width: 26rem) {
+  .site-footer { align-items: flex-start; flex-direction: column; gap: .6rem; }
+}
