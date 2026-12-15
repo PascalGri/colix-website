@@ -1,0 +1,38 @@
+.wand-film {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius, 1.25rem);
+  background: #c3dfec;
+  aspect-ratio: 16 / 9;
+}
+.wand-film video { display: block; width: 100%; height: 100%; }
+.wand-controls:not([hidden]) {
+  position: absolute;
+  display: flex;
+  gap: .45rem;
+  right: clamp(.55rem, 2vw, 1.3rem);
+  bottom: clamp(.55rem, 2vw, 1.3rem);
+}
+.wand-controls button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: #fff;
+  background: #0c202edb;
+  border-radius: 50%;
+  border: 1px solid #ffffff50;
+  cursor: pointer;
+}
+.wand-controls button:hover { background: #0c202e; }
+.wand-film .wand-controls button:focus-visible { outline: 3px solid #101820; outline-offset: 2px; }
+.wand-controls svg { width: 21px; height: 21px; fill: currentColor; }
+.wand-controls button:not(.active) .on, .wand-controls button.active .off { display: none; }
+.wand-compare summary { cursor: pointer; color: var(--accent-link); width: fit-content; padding-block: 1rem; }
+.wand-section { padding-top: clamp(3rem, 7vw, 6rem); scroll-margin-top: 1.5rem; }
+.wand-section p { max-width: 42rem; margin: 1rem 0 2rem; font-size: clamp(1rem, 1.7vw, 1.2rem); }
+.wand-section .wand-film { box-shadow: 0 15px 44px #264d461a; }
+@media (max-width: 39rem) {
+  .wand-controls:not([hidden]) { flex-direction: column; bottom: 50%; transform: translateY(50%); right: .35rem; }
+}

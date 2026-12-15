@@ -11,6 +11,8 @@
   <link rel="canonical" href="https://pascalgri.github.io/colix-website/">
   <link rel="icon" href="assets/colix-icon.png">
   <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="wand.css">
+  <script src="wand.js" defer></script>
   <script src="store.js" defer></script>
   <script src="motion.js?v=3" defer></script>
 </head>
@@ -63,6 +65,28 @@
           <img src="assets/colix-maskieren.webp" alt="Die blaue Emaillekanne freigestellt auf transparentem Hintergrund." loading="lazy" width="1280" height="800">
           <figcaption>Mit Ebenenmaske</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <section class="wand-section shell" id="zauberstab" aria-labelledby="wand-title">
+      <div data-reveal>
+        <h2 id="wand-title">Eine Kamera, viele Farben.</h2>
+        <p>Vorschau auf den Zauberstab in Colix Pro für Mac. Wähle das Gehäuse aus und färbe es um. Stelle die Kamera frei, um den Hintergrund durch eine Farbe oder ein Foto zu ersetzen.</p>
+      </div>
+      <div class="wand-film">
+        <video width="1280" height="720" muted loop playsinline controls preload="none"
+               poster="assets/colix-zauberstab.jpg" src="assets/colix-zauberstab.mp4"
+               aria-label="Colix Pro zeigt den Zauberstab. Abwechselnd ändern sich Kamerafarbe und Hintergrund. Die freigestellte Kamera kehrt zum roten Original auf Hellblau zurück.">
+          <a href="assets/colix-zauberstab.mp4">Zauberstab-Demo ansehen</a>
+        </video>
+        <div class="wand-controls" hidden>
+          <button type="button" data-play aria-label="Video abspielen">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="on" d="M5 4h5v16H5zm9 0h5v16h-5z"/><path class="off" d="M6 3l15 9-15 9z"/></svg>
+          </button>
+          <button type="button" data-sound aria-label="Ton einschalten">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9h4l6-5v16l-6-5H2z"/><g stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path class="on" d="M15.5 8a6 6 0 010 8M18 5a10 10 0 010 14"/><path class="off" d="M16 9l6 6m0-6-6 6"/></g></svg>
+          </button>
+        </div>
       </div>
     </section>
 
